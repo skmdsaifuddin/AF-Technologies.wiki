@@ -1,0 +1,3 @@
+Best Web Development in India
+AF TECHNOLOGIES is an Indian based service provider web designing and developing company. We can provide creative web design, artistic-logo design and web development solutions along with web hosting services like Domain Registration, Domain transfer, web site hosting and many more. We use most emerging techniques and technologies like HTML, CSS, JAVA Script, jQuery, Ajax, PHP, MysQli, PDO, Web Applications etc for providing the best solutions to our esteemed clients. We follow the complete industry oriented methodologies to implement the solutions in a best way. We compete ourselves in providing and implementing new software in all our services with the motto to customize our products for client delight. 
+www.aftechnologies.in
